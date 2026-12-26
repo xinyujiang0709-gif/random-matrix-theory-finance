@@ -14,11 +14,24 @@ London, M1R).
 ## Run
 
 ```bash
-pip install yfinance pandas numpy scipy matplotlib
+pip install -r requirements.txt
 python rmt_01_mp_verification.py       # MP law + simulated Wishart check
 python rmt_02_sp500_application.py     # real data, cleaning, portfolio test
 python rmt_03_figures.py               # figures
 ```
+
+## Tests
+
+```bash
+pytest
+```
+
+24 tests, synthetic data only, no network, under a second. They check the claims the
+project rests on rather than chasing coverage: that the MP density integrates to one
+over its support, that pure noise stays inside the band while a planted common factor
+escapes it, that eigenvalue clipping returns a valid positive semi-definite correlation
+matrix, and that the minimum-variance weights reduce to the closed form when the assets
+are uncorrelated.
 
 ## 1. The noise benchmark
 

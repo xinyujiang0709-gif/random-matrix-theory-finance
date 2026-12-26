@@ -1,0 +1,8 @@
+# tested with the versions in the comments
+numpy>=1.26        # 2.1.3
+pandas>=2.0        # 3.0.1
+matplotlib>=3.7    # 3.10.0
+yfinance>=0.2      # 1.4.1
+
+# tests only
+pytest>=7.4        # 8.3.4
